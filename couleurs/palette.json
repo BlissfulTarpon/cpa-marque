@@ -1,0 +1,21 @@
+{
+ "source": "Guide de marque CPA (documents/guide-de-marque-CPA.pdf, p. 16). Couleurs officielles du logo et de la marque.",
+ "principales": {
+  "bleu-cpa": {"hex": "#080678", "rgb": [8, 6, 120], "cmyk": [100, 98, 12, 17], "pantone": "2735 C", "usage": "Couleur du logo, fonds, textes"},
+  "blanc": {"hex": "#FFFFFF", "rgb": [255, 255, 255], "cmyk": [0, 0, 0, 0]}
+ },
+ "secondaires": {
+  "rouge-orange": {"hex": "#DE5535", "rgb": [222, 85, 53], "cmyk": [0, 81, 80, 0], "pantone": "171 C"},
+  "orange": {"hex": "#E47C39", "rgb": [228, 124, 57], "cmyk": [0, 61, 83, 0], "pantone": "1575 C"},
+  "jaune-orange": {"hex": "#EAA33C", "rgb": [234, 163, 60], "cmyk": [0, 39, 87, 0], "pantone": "1375 C"},
+  "bleu-vif": {"hex": "#1C49C6", "rgb": [28, 73, 198], "cmyk": [94, 71, 0, 0], "pantone": "2728 C"}
+ },
+ "degrade-logo": {"de": "#DE5535", "a": "#EAA33C", "usage": "Engrenage et sous-titre du logo couleur (linéaire, gauche vers droite)"},
+ "kit-documents-2026": {
+  "source": "documents/kit-de-marque-et-gabarits-CPA.pptx. Palette des gabarits de documents marketing. Ne s'applique PAS au logo.",
+  "navy-cpa": "#1E2761", "navy-profond": "#16335A", "navy-decor": "#2A3A7C",
+  "orange-cpa": "#E8871E", "orange-fonce": "#D97A1A", "teinte-orange": "#FDF3E3",
+  "parcours-bleu": "#2F6FB0", "parcours-teal": "#0E8A86",
+  "fond-carte": "#EFF1F8", "fond-page": "#F4F7FC", "texte": "#3A3F4A", "texte-secondaire": "#5A6070", "bordure": "#D5DCEA"
+ }
+}
